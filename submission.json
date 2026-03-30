@@ -1,0 +1,7 @@
+{
+  "prompt": "A surreal, emotionally powerful visualization of climate change: a giant pair of human lungs made entirely of densely packed city skylines, skyscrapers forming the bronchial structures. The left lung is dark, suffocating, filled with black smoke, smog, and industrial haze, buildings crumbling and emitting pollution. The right lung is partially submerged in rising ocean water, with flooded streets and half-drowned buildings, subtle reflections and debris floating. Tiny human silhouettes visible for scale, appearing fragile and overwhelmed. No text, no labels. Cinematic lighting, high contrast, hyper-detailed, moody atmosphere, symbolic composition, magazine cover style, not a chart, no graphs, no diagrams, avoid globe imagery, avoid thermometer imagery.",
+  "model": "DALL·E 3",
+  "dataset_name": "Global Carbon Project CO2 Emissions Dataset",
+  "dataset_url": "https://www.globalcarbonproject.org/carbonbudget/",
+  "insight": "A small number of dense urban regions are responsible for a disproportionate share of global CO2 emissions, intensifying climate risk where people are most concentrated."
+}
